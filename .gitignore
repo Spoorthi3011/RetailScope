@@ -1,0 +1,22 @@
+# Datasets
+data/raw/*
+data/processed/*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# Editor
+.vscode/
+
+# Temporary files
+~$*
+*.tmp
+Thumbs.db
