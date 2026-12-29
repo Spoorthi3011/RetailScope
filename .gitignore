@@ -20,3 +20,5 @@ __pycache__/
 ~$*
 *.tmp
 Thumbs.db
+# Power BI local files
+*.pbix
